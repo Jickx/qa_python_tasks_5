@@ -6,6 +6,6 @@ driver = webdriver.Chrome()
 driver.get("https://qa-mesto.praktikum-services.ru/")
 
 # Найди кнопку и кликни по ней
-driver.find_element(...)...
+driver.find_element(By.CSS_SELECTOR, '.auth-form__button').click()
 
 driver.quit()
